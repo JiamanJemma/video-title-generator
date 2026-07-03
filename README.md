@@ -85,6 +85,12 @@ social-creator-toolkit          social-auto-upload
     - 时段优化
 ```
 
+## 可选 X/Twitter 选题来源
+
+如果选题需要公开 X/Twitter 语境，可以先用 TweetClaw 或 Xquik 导出一份已审核来源包，再进入标题和文案生成流程。建议只保留 `url`、`text`、`author`、`source`、`checkedAt`、`reason` 这些字段，作为事实依据和热点判断，不要把账号 Cookie、浏览器会话、二维码截图或 API Key 放进本技能目录。
+
+这些来源只用于分析和改写参考。标题选择、平台适配、封面提示词、发布时间推荐和 social-auto-upload 发布仍由本工具链完成。
+
 ## 依赖工具
 
 - **Gemini CLI**: AI 文案生成
